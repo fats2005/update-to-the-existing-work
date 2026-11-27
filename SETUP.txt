@@ -1,0 +1,20 @@
+MTAACONNECT QUICK SETUP
+
+1) Install Node.js LTS.
+2) Extract the ZIP and open its folder in VS Code.
+3) Copy .env.example to .env.
+4) Change JWT_SECRET and ADMIN_KEY to long private values.
+5) Terminal commands:
+   npm install
+   npm start
+6) Visit http://localhost:3000
+
+This is a development MVP. M-Pesa reference submissions are manually reviewed; no live Daraja payment connection is included. See README.md for details.
+
+NEW FEATURES IN THIS VERSION
+- Settings button: language preference (English/Kiswahili), light/dark theme, star rating and WhatsApp help.
+- Service category tiles use icons for different trades.
+- Worker profile requires a county, town/estate, and KSh 100 listing-fee M-Pesa reference before profile submission.
+- GPS location button requests browser location permission; use HTTPS or localhost. User must also select county and enter town/estate.
+IMPORTANT PAYMENT LIMITATION
+This package does NOT send an actual M-Pesa STK Push. Worker/customer payment references are entered and reviewed manually. For automatic phone prompts, configure Safaricom Daraja credentials and implement server-side STK Push + callback verification. Never collect or store a customer's M-Pesa PIN.
